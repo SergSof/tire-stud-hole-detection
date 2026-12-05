@@ -25,6 +25,4 @@ https://github.com/user-attachments/assets/3f8dcd25-e2b8-4f58-ae2e-be6efe5d11ca
 
 [Download the original video from GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Watch the full video on Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk)
 
-![The tire-studding machine in operation](installation.jpg)
-
 Sergei Kondratov
