@@ -1,26 +1,30 @@
-# Машинное зрение для шипования шин
+# Computer Vision for Tire Studding
 
-**Задача:** находить центры отверстий под шипы на изображении шины. Для установки требовалось позиционирование с допуском ±1 мм.
+**English** | [Русский](README.ru.md)
 
-## Как устроено решение
+## The task
 
-1. **Найти отверстия.** Первая модель YOLO находит отверстия на общем кадре шины.
-2. **Уточнить центры.** Для каждого найденного отверстия вырезается область 256 × 256 пикселей. Вторая модель YOLO уточняет положение отверстия на этом фрагменте. Координаты возвращаются в систему координат исходного кадра.
+Locate the centers of stud holes in tire images so the studding machine can position its tool. The required positioning tolerance was ±1 mm.
 
-Общий кадр позволяет найти все кандидаты, а отдельные фрагменты позволяют уточнить центр, не уменьшая весь кадр до размера входа второй модели.
+## How it works
 
-## Результат
+1. **Detect the holes.** The first YOLO model locates stud holes in the full image of the tire tread.
+2. **Refine each center.** A second YOLO model works on a 256 × 256 pixel crop around each detection. The refined coordinates are mapped back to the original image.
 
-Решение работает в составе установки. На этапе наладки для реализованной части был достигнут требуемый допуск ±1 мм. Видео показывает работу установки, но не является протоколом измерений точности.
+The full image provides coverage, while the local crops preserve the detail needed to refine each position.
 
-## Демонстрация
+## Result
 
-![Кадр работающей установки для шипования шин](installation.jpg)
+The vision system was put into operation on the studding machine. During commissioning, the vision component met the required ±1 mm positioning tolerance. The video shows the machine in operation; it is not a measurement report.
 
-[Скачать полное видео с GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Смотреть в Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk) · [Описание проекта в «Сетке»](https://setka.ru/posts/01a23c59-36ed-7a63-aba2-444738f91b44)
+## Demo
 
----
+22 seconds of the machine in operation:
 
-**English summary.** An industrial computer-vision case study for tire studding. A first YOLO detector locates stud holes in the full frame; a second YOLO model refines each position in a 256 × 256 crop. The required positioning tolerance of ±1 mm was achieved during commissioning for the implemented vision component.
+https://github.com/user-attachments/assets/3f8dcd25-e2b8-4f58-ae2e-be6efe5d11ca
 
-Сергей Кондратов
+[Download the original video from GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Watch the full video on Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk)
+
+![The tire-studding machine in operation](installation.jpg)
+
+Sergei Kondratov
