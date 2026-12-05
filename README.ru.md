@@ -19,7 +19,7 @@
 
 22 секунды работы установки:
 
-https://github.com/user-attachments/assets/3f8dcd25-e2b8-4f58-ae2e-be6efe5d11ca
+https://github.com/user-attachments/assets/3c470628-0209-46da-8b02-0004ac62faba
 
 [Скачать полное видео с GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Смотреть в Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk) · [Описание проекта в «Сетке»](https://setka.ru/posts/01a23c59-36ed-7a63-aba2-444738f91b44)
 
