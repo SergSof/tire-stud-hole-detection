@@ -21,7 +21,7 @@ The vision system was put into operation on the studding machine. During commiss
 
 22 seconds of the machine in operation:
 
-https://github.com/user-attachments/assets/3f8dcd25-e2b8-4f58-ae2e-be6efe5d11ca
+https://github.com/user-attachments/assets/3c470628-0209-46da-8b02-0004ac62faba
 
 [Download the original video from GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Watch the full video on Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk)
 
