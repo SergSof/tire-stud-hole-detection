@@ -17,7 +17,7 @@
 
 ![Кадр работающей установки для шипования шин](installation.jpg)
 
-[Полное видео работы установки (6:29, Google Drive)](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk) · [Описание проекта в «Сетке»](https://setka.ru/posts/01a23c59-36ed-7a63-aba2-444738f91b44)
+[Скачать полное видео с GitHub (MP4, 6:29)](https://github.com/SergSof/tire-stud-hole-detection/releases/download/demo-v1/tire-studding-demo.mp4) · [Смотреть в Google Drive](https://drive.google.com/file/d/1QT-qLi-baOU4Xo3MGja5Wmln1d57yQNn/view?usp=drivesdk) · [Описание проекта в «Сетке»](https://setka.ru/posts/01a23c59-36ed-7a63-aba2-444738f91b44)
 
 ---
 
